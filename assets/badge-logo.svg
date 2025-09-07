@@ -1,0 +1,12 @@
+<!-- assets/logo.svg (simple badge-like logo) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="80" viewBox="0 0 240 80">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#f6b21b"/><stop offset="1" stop-color="#f18c00"/>
+    </linearGradient>
+  </defs>
+  <rect rx="12" ry="12" width="240" height="80" fill="url(#g)"/>
+  <text x="120" y="50" font-family="Inter, Arial, sans-serif" font-size="28" text-anchor="middle" fill="#fff" font-weight="700">
+    Fruits Market
+  </text>
+</svg>
